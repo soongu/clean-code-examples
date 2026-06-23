@@ -16,8 +16,8 @@ class DemeterTest {
         OrderBefore before = new OrderBefore(customer);
         OrderAfter after = new OrderAfter(customer);
 
-        // Before: order.getCustomer().getAddress().getCity() — 점 세 개
-        String cityViaChain = before.getCustomer().cityForShipping();
+        // Before: order.getCustomer().getAddress().city() — 점 세 개(기차 충돌)
+        String cityViaChain = before.getCustomer().getAddress().city();
 
         // After: order.shipToCity() — 점 하나
         String cityViaDelegation = after.shipToCity();
