@@ -1,0 +1,22 @@
+# 팀 전체가 공유하는 포매팅 약속 — 개인 IDE 취향이 아니라 저장소가 강제한다.
+# (A-1 Step 7: "내 취향 말고 팀의 약속")
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.java]
+indent_style = space
+indent_size = 4
+max_line_length = 120
+
+[*.py]
+indent_style = space
+indent_size = 4
+
+[*.{kts,gradle}]
+indent_style = space
+indent_size = 4
